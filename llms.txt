@@ -3,7 +3,7 @@
 > Freelance software developer building websites, cross-platform iOS and Android
 > apps in Flutter, AI crawl optimization, and published books. Four apps live on the
 > App Store (IntelliEats, BingoBEE, RemindIQ, TinySorts) and 10 books on Amazon. Former software engineer at a multinational engineering company in India,
-> with 4 years professional experience. 19 live projects
+> with 4 years professional experience. 20 live projects
 > shipped. Based in Michigan, USA — works with clients remotely worldwide.
 > Currently available for freelance work.
 
@@ -72,6 +72,12 @@ price and timeline before work begins.
   Moon base. No ads, no in-app purchases. Free, ages 4+.
   https://apps.apple.com/us/app/tinysorts-sort-learn/id6803122456
   Website: https://mnidhi20.github.io/tinysorts-site/
+- **Koolcraft (koolcraftgifts.com)** — custom gifts storefront, designed and built end to
+  end including the brand. Personalised T-shirts, mugs and tumblers, wood and acrylic
+  ornaments, kitchen jars, laser-cut bookmarks, tea light decor, holiday tags and device
+  stickers. Features an interactive customization basket, before/after transformation
+  sliders, a gift matchmaker, tiered bulk pricing for schools and groups, customer reviews,
+  free digital proofs and a 2–24 hour quote turnaround. https://koolcraftgifts.com/
 - **Learn the Basics** — https://www.learnthebasics.org/ — Kid-friendly website
   teaching AI, machine learning, neural networks and LLMs, with paid printable
   study material.

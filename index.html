@@ -361,6 +361,11 @@
   .shot-preview a { display: grid; place-items: center; width: 100%; height: 100%; grid-template-areas: "stack"; }
   .shot-preview a > * { grid-area: stack; }
   [hidden] { display: none !important; }
+  .shot-preview iframe {
+    height: 100%; aspect-ratio: 9 / 16; width: auto; max-width: 100%;
+    border: 0; border-radius: 14px; display: block; background: #000;
+    box-shadow: 0 14px 34px rgba(20,12,60,.28);
+  }
   .shot-preview video {
     max-width: 100%; max-height: 100%; width: auto; height: auto;
     display: block; border-radius: 14px; box-shadow: 0 14px 34px rgba(20,12,60,.28);
@@ -943,10 +948,13 @@
 
         <!-- KoolCraft -->
         <div class="card reveal" data-cat="web">
-          <div class="preview shot-preview" style="background:linear-gradient(150deg,#fdf8ee,var(--bg-soft));">
-            <a href="https://koolcraftgifts.com/" target="_blank" rel="noopener" aria-label="Open Koolcraft Gifts">
-              <img src="images/koolcraft-logo.jpg" alt="Koolcraft — Custom Gifts for Every Occasion, logo." loading="lazy" />
-            </a>
+          <div class="preview">
+            <div class="browser-bar"><i style="background:#ff5f57"></i><i style="background:#febc2e"></i><i style="background:#28c840"></i><span class="u">koolcraftgifts.com</span></div>
+            <div class="frame-holder">
+              <div class="frame-poster"><div><div class="pname">Koolcraft</div><div class="psub">Live preview — click to open ↗</div></div></div>
+              <iframe src="https://koolcraftgifts.com/" loading="lazy" title="Koolcraft preview" scrolling="no"></iframe>
+              <a class="frame-overlay" href="https://koolcraftgifts.com/" target="_blank" rel="noopener" aria-label="Open Koolcraft"><span class="open-hint">Open live ↗</span></a>
+            </div>
             <div class="live-badge">New — live store</div>
           </div>
           <div class="card-body">
@@ -1038,9 +1046,7 @@
         <!-- APP: IntelliEats -->
         <div class="card reveal" data-cat="app">
           <div class="preview shot-preview">
-            <a href="https://apps.apple.com/us/app/intellieats/id6744873855" target="_blank" rel="noopener" aria-label="Open IntelliEats on the App Store">
-              <img src="images/intellieats-app.jpg" alt="IntelliEats app — Eat Smart. Live Healthy. Premium ingredient detection for nut allergy, gluten, lactose, keto, vegetarian and vegan." loading="lazy" />
-            </a>
+            <iframe src="https://www.youtube.com/embed/zVswrYnZVDg?rel=0&modestbranding=1&playsinline=1&autoplay=1&mute=1&loop=1&playlist=zVswrYnZVDg" title="IntelliEats app demo" loading="lazy" frameborder="0" allow="autoplay; encrypted-media; picture-in-picture" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
             <div class="live-badge">Live on both stores</div>
           </div>
           <div class="card-body">
@@ -1052,7 +1058,7 @@
             <div class="card-links">
               <a href="https://apps.apple.com/us/app/intellieats/id6744873855" target="_blank" rel="noopener"> App Store ↗</a>
               <a href="https://play.google.com/store/apps/details?id=com.Lakh.intelli_eats" target="_blank" rel="noopener">Google Play ↗</a>
-              <a href="https://youtube.com/shorts/qnY6jCp0lqM" target="_blank" rel="noopener">▶ Watch demo ↗</a>
+              <a href="https://youtube.com/shorts/zVswrYnZVDg" target="_blank" rel="noopener">▶ Watch on YouTube ↗</a>
             </div>
           </div>
         </div>
@@ -1060,13 +1066,7 @@
         <!-- APP: BingoBEE -->
         <div class="card reveal" data-cat="app">
           <div class="preview shot-preview">
-            <a href="https://apps.apple.com/us/app/bingobee-educational-bingo/id6773800946" target="_blank" rel="noopener" aria-label="Open BingoBEE on the App Store">
-              <video autoplay muted loop playsinline preload="metadata"
-                     poster="images/bingobee-poster.jpg"
-                     aria-label="BingoBEE educational bingo app preview">
-                <source src="bingobee-preview.mp4" type="video/mp4" />
-              </video>
-            </a>
+            <iframe src="https://www.youtube.com/embed/uxQeK5SwbmQ?rel=0&modestbranding=1&playsinline=1&autoplay=1&mute=1&loop=1&playlist=uxQeK5SwbmQ" title="BingoBEE app demo" loading="lazy" frameborder="0" allow="autoplay; encrypted-media; picture-in-picture" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
             <div class="live-badge">New — live on the App Store</div>
           </div>
           <div class="card-body">
@@ -1077,7 +1077,7 @@
             <div class="stack"><span>Flutter</span><span>iOS &amp; iPad</span><span>Game design</span><span>In-app purchases</span><span>Printable exports</span></div>
             <div class="card-links">
               <a href="https://apps.apple.com/us/app/bingobee-educational-bingo/id6773800946" target="_blank" rel="noopener"> App Store ↗</a>
-              <a href="https://youtube.com/shorts/uxQeK5SwbmQ" target="_blank" rel="noopener">▶ Watch demo ↗</a>
+              <a href="https://youtube.com/shorts/uxQeK5SwbmQ" target="_blank" rel="noopener">▶ Watch on YouTube ↗</a>
             </div>
           </div>
         </div>
@@ -1109,13 +1109,7 @@
         <!-- APP: TinySorts -->
         <div class="card reveal" data-cat="app">
           <div class="preview shot-preview">
-            <a href="https://apps.apple.com/us/app/tinysorts-sort-learn/id6803122456" target="_blank" rel="noopener" aria-label="Open TinySorts on the App Store">
-              <video autoplay muted loop playsinline preload="metadata"
-                     poster="images/tinysorts-poster.jpg"
-                     aria-label="TinySorts: Sort &amp; Learn app preview">
-                <source src="tinysorts-preview.mp4" type="video/mp4" />
-              </video>
-            </a>
+            <iframe src="https://www.youtube.com/embed/rIWHOX-EMKs?rel=0&modestbranding=1&playsinline=1&autoplay=1&mute=1&loop=1&playlist=rIWHOX-EMKs" title="TinySorts app demo" loading="lazy" frameborder="0" allow="autoplay; encrypted-media; picture-in-picture" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
             <div class="live-badge">New — live on the App Store</div>
           </div>
           <div class="card-body">
@@ -1126,7 +1120,7 @@
             <div class="stack"><span>Flutter</span><span>Game design</span><span>Curriculum design</span><span>Progression &amp; XP</span><span>iOS &amp; iPad</span></div>
             <div class="card-links">
               <a href="https://apps.apple.com/us/app/tinysorts-sort-learn/id6803122456" target="_blank" rel="noopener"> App Store ↗</a>
-              <a href="https://youtube.com/shorts/rIWHOX-EMKs" target="_blank" rel="noopener">▶ Watch demo ↗</a>
+              <a href="https://youtube.com/shorts/rIWHOX-EMKs" target="_blank" rel="noopener">▶ Watch on YouTube ↗</a>
               <a href="https://mnidhi20.github.io/tinysorts-site/" target="_blank" rel="noopener">Website ↗</a>
             </div>
           </div>

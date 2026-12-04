@@ -562,7 +562,6 @@
       "jobTitle": "Flutter Developer, Web Developer & AI Solutions Consultant",
       "description": "Freelance software developer building websites, cross-platform iOS and Android apps in Flutter, AI crawl optimization, and published books. Former software engineer at a multinational engineering company in India with four years of professional experience.",
       "email": "mailto:snidmat20@gmail.com",
-      "telephone": "+1-616-610-7226",
       "url": "https://mnidhi20.github.io/nmDigitalStudio/",
       "image": "https://mnidhi20.github.io/nmDigitalStudio/images/nidhi-portrait.jpg",
       "sameAs": [
@@ -587,7 +586,6 @@
       "description": "Freelance development studio building websites, iOS and Android apps, AI crawl optimization, and educational books. Every project designed, built and launched end to end by one developer.",
       "url": "https://mnidhi20.github.io/nmDigitalStudio/",
       "email": "mailto:snidmat20@gmail.com",
-      "telephone": "+1-616-610-7226",
       "founder": { "@id": "https://mnidhi20.github.io/nmDigitalStudio/#nidhi" },
       "areaServed": { "@type": "Place", "name": "Worldwide (remote)" },
       "availableLanguage": "English",
@@ -758,7 +756,7 @@
         { "@type": "Question", "name": "What experience does Nidhi Matele have?",
           "acceptedAnswer": { "@type": "Answer", "text": "She spent four years as a software developer at a multinational engineering company in India before moving to the USA. She has since shipped more than a dozen live projects: four published apps (IntelliEats, rated 5.0 on the App Store and also on Google Play; BingoBEE, an educational bingo game; RemindIQ, a scan-to-reminders utility; and TinySorts, a 300-level learning game), five live websites, and ten books published on Amazon." } },
         { "@type": "Question", "name": "Does Nidhi Matele work remotely?",
-          "acceptedAnswer": { "@type": "Answer", "text": "Yes. She is based in Michigan, USA and works with clients remotely worldwide. Enquiries can be sent by email to snidmat20@gmail.com or by WhatsApp to +1 616 610 7226." } }
+          "acceptedAnswer": { "@type": "Answer", "text": "Yes. She works with clients remotely, worldwide. Enquiries can be sent by email to snidmat20@gmail.com." } }
       ]
     }
   ]
@@ -803,7 +801,9 @@
       <div class="cta-row">
         <a href="#work" class="btn btn-primary">See my work →</a>
         <a href="#contact" class="btn btn-ghost">Start a project</a>
+        <!-- PHONE HIDDEN — delete this comment wrapper to bring the WhatsApp button back
         <a id="waHero" href="#" class="btn btn-wa" target="_blank" rel="noopener">💬 WhatsApp me</a>
+        -->
       </div>
       <div class="stats">
         <div class="stat reveal"><b>20</b><span>Live projects shipped</span></div>
@@ -1587,7 +1587,7 @@
         </details>
         <details class="faq reveal">
           <summary>Do you work remotely?</summary>
-          <p>Yes. I'm based in Michigan, USA and work with clients anywhere. Most projects run over email and WhatsApp, with calls whenever they're useful.</p>
+          <p>Yes. I work with clients remotely, anywhere. Most projects run over email, with calls whenever they're useful.</p>
         </details>
       </div>
     </div>
@@ -1601,10 +1601,12 @@
         <h2>Have a project in mind?</h2>
         <p>Tell me a little about what you need — a website, an app, or study material. I'll get back to you quickly with ideas and next steps. No obligation.</p>
         <div class="contact-methods">
+          <!-- PHONE HIDDEN — delete this comment wrapper to bring WhatsApp back
           <a id="waCard" class="cm" href="#" target="_blank" rel="noopener">
             <div class="ic">💬</div>
             <div><b>WhatsApp</b><span>Fastest way to reach me</span></div>
           </a>
+          -->
           <a class="cm" href="mailto:snidmat20@gmail.com">
             <div class="ic">✉️</div>
             <div><b>Email</b><span>snidmat20@gmail.com</span></div>
@@ -1644,7 +1646,7 @@
           <textarea id="msg" name="message" placeholder="A few sentences about your idea, goals, and timeline..." required></textarea>
         </div>
         <button type="submit" class="btn btn-primary">Send message →</button>
-        <p class="form-note">Your message opens in your email app, ready to send. Prefer chat? Use WhatsApp above.</p>
+        <p class="form-note">Your message opens in your email app, ready to send.</p>
       </form>
     </div>
   </section>
@@ -1664,15 +1666,15 @@
      EDIT THIS: put your WhatsApp number here (country code + number,
      digits only, no + or spaces). Example India: 919876543210
      ============================================================ */
-  const WHATSAPP_NUMBER = "16166107226";
+  const WHATSAPP_NUMBER = "";   // hidden for now — see RESTORE-WHATSAPP.txt to switch it back on
   const CONTACT_EMAIL = "snidmat20@gmail.com";
 
   // Build WhatsApp links
   (function () {
     var msg = encodeURIComponent("Hi Nidhi! I saw your portfolio and I'd like to discuss a project.");
-    var url = "https://wa.me/" + WHATSAPP_NUMBER + "?text=" + msg;
-    document.getElementById("waHero").href = url;
-    document.getElementById("waCard").href = url;
+    var url = WHATSAPP_NUMBER ? ("https://wa.me/" + WHATSAPP_NUMBER + "?text=" + msg) : "#";
+    var _wa1 = document.getElementById("waHero"); if (_wa1) _wa1.href = url;   // hidden for now
+    var _wa2 = document.getElementById("waCard"); if (_wa2) _wa2.href = url;   // hidden for now
     document.getElementById("yr").textContent = new Date().getFullYear();
   })();
 
